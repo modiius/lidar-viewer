@@ -1,6 +1,6 @@
 # LiDAR change viewer
 
-A web page to look through all tiles of the two [data-lidar](https://github.com/modiius/data-lidar) datasets in 3D:
+A web page to look through all tiles of the [data-lidar](https://github.com/modiius/data-lidar) datasets in 3D:
 both dates, the change labels and the heights. It reads the tiles straight from Hugging Face, so there is no data in
 this folder and nothing to install or build.
 

@@ -5,7 +5,8 @@ const HUB = "https://huggingface.co";
 
 export const DATASETS = {
   urb3dcd_v2: { repo: "modyybiick/urb3dcd-v2-1m-tiles", title: "Urb3DCD-V2", about: "Lyon, simulated LiDAR" },
-  klagenfurt: { repo: "modyybiick/klagenfurt-1m-tiles", title: "Klagenfurt", about: "MultiChange3D, real LiDAR" },
+  klagenfurt: { repo: "modyybiick/klagenfurt-1m-tiles", title: "Klagenfurt", about: "MultiChange3D, real LiDAR, thinned at random" },
+  klagenfurt_voxel: { repo: "modyybiick/klagenfurt-voxel-tiles", title: "Klagenfurt (voxel)", about: "MultiChange3D, real LiDAR, thinned with a 2 m voxel grid" },
 };
 
 /** List the tiles of a dataset: [{ id, split, name, megabytes, url }]. */
